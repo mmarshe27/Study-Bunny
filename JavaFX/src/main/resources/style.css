@@ -1,0 +1,58 @@
+/* Background */
+.root {
+    -fx-background-color: #fffafc; /* very soft pastel pink */
+    -fx-font-family: "Quicksand", "Comic Sans MS", sans-serif;
+}
+
+/* Title Labels */
+.label.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ff9eb5; /* pastel pink */
+}
+
+/* Regular Labels */
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #555; /* softer than pure black */
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #ffd1dc; /* pastel pink */
+    -fx-text-fill: #444;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-padding: 6 14;
+}
+
+.button:hover {
+    -fx-background-color: #ffb6c1; /* brighter pink */
+}
+
+/* Back button */
+.button.back {
+    -fx-background-color: #cde7ff; /* pastel blue */
+}
+
+.button.back:hover {
+    -fx-background-color: #b5dbff;
+}
+
+/* Input fields */
+.text-field, .password-field {
+    -fx-background-color: #fff;
+    -fx-border-color: #ffd1dc;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 5;
+}
+
+/* ScrollPane */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
